@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<InvoicesDoc
+	xmlns="http://www.aade.gr/myDATA/invoice/v1.0"
+	xmlns:icls="https://www.aade.gr/myDATA/incomeClassificaton/v1.0"
+	xmlns:ecls="https://www.aade.gr/myDATA/expensesClassificaton/v1.0"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.aade.gr/myDATA/invoice/v1.0
+ schema.xsd">
+	<invoice>
+		<issuer>
+			<vatNumber>075014281</vatNumber>
+			<country>GR</country>
+			<branch>0</branch>
+			<name>ΧΑΤΖΗΙΩΑΝΝΙΔΗΣ ΙΟΡΔΑΝΗΣ</name>
+			<address>
+				<street>ΒΑΚΧΟΥ</street>
+				<number>5</number>
+				<postalCode>54628</postalCode>
+				<city>ΘΕΣΣΑΛΟΝΙΚΗ</city>
+			</address>
+		</issuer>
+		<counterpart>
+			<vatNumber>099795837</vatNumber>
+			<country>GR</country>
+			<branch>0</branch>
+			<name>HIGHLAND</name>
+			<address>
+				<street>ΗΠΕΙΡΟΥ 9</street>
+				<number>_</number>
+				<postalCode>11111</postalCode>
+				<city>ΑΓ ΠΑΥΛΟΣ</city>
+			</address>
+		</counterpart>
+		<invoiceHeader>
+			<series>0</series>
+			<aa>6</aa>
+			<issueDate>2024-09-02</issueDate>
+			<invoiceType>9.3</invoiceType>
+			<dispatchDate>2024-09-02</dispatchDate>
+			<dispatchTime>13:45:00.00</dispatchTime>
+			<vehicleNumber/>
+			<movePurpose>1</movePurpose>
+			<otherDeliveryNoteHeader>
+				<loadingAddress>
+					<street>ΒΑΚΧΟΥ</street>
+					<number>5</number>
+					<postalCode>54628</postalCode>
+					<city>ΘΕΣΣΑΛΟΝΙΚΗ</city>
+				</loadingAddress>
+				<deliveryAddress>
+					<street>ΗΠΕΙΡΟΥ 9</street>
+					<number>_</number>
+					<postalCode>11111</postalCode>
+					<city>ΑΓ ΠΑΥΛΟΣ</city>
+				</deliveryAddress>
+			</otherDeliveryNoteHeader>
+		</invoiceHeader>
+		<invoiceDetails>
+			<lineNumber>1</lineNumber>
+			<itemCode>00001</itemCode>
+			<itemDescr>ΕΙΔΟΣ 1</itemDescr>
+			<quantity>1.00000</quantity>
+			<measurementUnit>7</measurementUnit>
+			<netValue>0</netValue>
+			<vatCategory>8</vatCategory>
+			<vatAmount>0</vatAmount>
+			<incomeClassification>
+				<icls:classificationCategory>category3</icls:classificationCategory>
+				<icls:amount>0</icls:amount>
+			</incomeClassification>
+			<otherMeasurementUnitQuantity>1</otherMeasurementUnitQuantity>
+			<otherMeasurementUnitTitle>ΜΟΝΑΔΑ ΥΠΗΡΕΣΙΑΣ</otherMeasurementUnitTitle>
+		</invoiceDetails>
+		<invoiceDetails>
+			<lineNumber>2</lineNumber>
+			<itemCode>00002</itemCode>
+			<itemDescr>ΕΙΔΟΣ 2</itemDescr>
+			<quantity>2.00000</quantity>
+			<measurementUnit>2</measurementUnit>
+			<netValue>0</netValue>
+			<vatCategory>8</vatCategory>
+			<vatAmount>0</vatAmount>
+			<incomeClassification>
+				<icls:classificationCategory>category3</icls:classificationCategory>
+				<icls:amount>0</icls:amount>
+			</incomeClassification>
+		</invoiceDetails>
+		<invoiceDetails>
+			<lineNumber>3</lineNumber>
+			<itemCode>00003</itemCode>
+			<itemDescr>ΕΙΔΟΣ 3</itemDescr>
+			<quantity>3.00000</quantity>
+			<measurementUnit>4</measurementUnit>
+			<netValue>0</netValue>
+			<vatCategory>8</vatCategory>
+			<vatAmount>0</vatAmount>
+			<incomeClassification>
+				<icls:classificationCategory>category3</icls:classificationCategory>
+				<icls:amount>0</icls:amount>
+			</incomeClassification>
+		</invoiceDetails>
+		<invoiceSummary>
+			<totalNetValue>0</totalNetValue>
+			<totalVatAmount>0</totalVatAmount>
+			<totalWithheldAmount>0</totalWithheldAmount>
+			<totalFeesAmount>0</totalFeesAmount>
+			<totalStampDutyAmount>0</totalStampDutyAmount>
+			<totalOtherTaxesAmount>0</totalOtherTaxesAmount>
+			<totalDeductionsAmount>0</totalDeductionsAmount>
+			<totalGrossValue>0</totalGrossValue>
+			<incomeClassification>
+				<icls:classificationCategory>category3</icls:classificationCategory>
+				<icls:amount>0</icls:amount>
+			</incomeClassification>
+		</invoiceSummary>
+	</invoice>
+</InvoicesDoc>
+
