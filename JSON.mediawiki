@@ -1,0 +1,188 @@
+{
+  "b2g": false,
+  "projectReference": null,
+  "buyerIdentifiers": null,
+  "contractReference": null,
+  "aadeData": {
+    "aadeMovePurpose": 1,
+    "aadeDispatchDate": "2024-11-21T12:38:54.1701881+02:00",
+    "aadeDispatchTime": "2024-11-21T12:38:54.1701881+02:00",
+    "aadeVehicleNumber": null,
+    "aadeInvoiceTypeCode": "11.1",
+    "otherDeliveryNoteHeader": {
+      "loadingAddress": {
+        "street": "ΣΙΝΩΠΗΣ 56",
+        "number": "56",
+        "postalCode": "14233",
+        "city": "ΝΕΑ ΙΩΝΙΑ"
+      },
+      "deliveryAddress": {
+        "street": "ΣΑΤΟΥΡΗ 93",
+        "number": "93",
+        "postalCode": "12333",
+        "city": "ATTIKH"
+      },
+      "startShippingBranch": null,
+      "completeShippingBranch": null
+    },
+    "incomeClassifications": [
+      {
+        "classificationType": "E3_561_003",
+        "classificationCategory": "category1_1",
+        "amount": 80.65
+      }
+    ],
+    "invoiceRowTypes": [
+      {
+        "lineNumber": 1,
+        "taricNo": null,
+        "itemCode": "97",
+        "itemDescr": "ΒΑΡΕΛΙ 80 ΛΙΤΡΩΝ ΛΑΔΙΟΥ",
+        "measurementUnit": 1,
+        "quantity": 1.0,
+        "netValue": 80.65,
+        "vatCategory": 1,
+        "vatExemptionCategory": null,
+        "vatAmount": 19.35,
+        "incomeClassification": [
+          {
+            "classificationType": "E3_561_003",
+            "classificationCategory": "category1_1",
+            "amount": 80.65
+          }
+        ]
+      }
+    ],
+    "isDeliveryNote": true,
+    "transmissionFailure": null,
+    "taxTotals": null,
+    "correlatedInvoices": null
+  },
+  "buyer": {
+    "buyerPostalAddress": {
+      "buyerCountryCode": "GR",
+      "buyerAddressLine1": "ΣΑΤΟΥΡΗ 93",
+      "buyerAddressLine2": "93",
+      "buyerPostCode": "12333",
+      "buyerCity": "ATTIKH"
+    },
+    "buyerVatIdentifier": "000000000",
+    "buyerTradingName": "ΔΙΑΧΕΙΡΙΣΗ ΚΤΙΡΙΟΥ",
+    "buyerName": "ΔΙΑΧΕΙΡΙΣΗ ΚΤΙΡΙΟΥ",
+    "buyerBranch": "",
+    "buyerElectronicAddress": {
+      "buyerElectronicAddress": "9933:",
+      "buyerElectronicAddressSchemeIdentifier": "9933"
+    }
+  },
+  "precedingInvoices": null,
+  "delivery": null,
+  "docTotal": {
+    "aadeDocTotals": {
+      "aadeTotalDeductionsAmount": 0.0,
+      "aadeTotalFeesAmount": 0.0,
+      "aadeTotalGrossValue": 100.0,
+      "aadeTotalNetValue": 80.65,
+      "aadeTotalOtherTaxesAmount": 0.0,
+      "aadeTotalStampDutyAmount": 0.0,
+      "aadeTotalVatAmount": 19.35,
+      "aadeTotalWitheldAmount": 0.0
+    },
+    "invoiceLinesNetAmountSum": 80.65,
+    "invoiceTotalAmountWithVat": 100.0,
+    "invoiceTotalVatAmount": 19.35,
+    "invoiceTotalWithoutVat": 80.65,
+    "amountDueForPayment": 100.0,
+    "documentLevelChargesSum": 0.0,
+    "paidAmount": 0.0,
+    "roundingAmount": 0.0,
+    "documentLevelAllowancesSum": 0.0,
+    "exchangeRate": 1
+  },
+  "vatBreakdowns": [
+    {
+      "aadeVatData": {
+        "aadeVatExemptionCategory": null,
+        "aadeVatCategory": 1
+      },
+      "categoryCode": "S",
+      "categoryRate": 24.0,
+      "categoryTaxAmount": 19.35,
+      "categoryTaxableAmount": 80.65,
+      "exemptionReasonCode": null,
+      "exemptionReasonText": null,
+      "invoice": null
+    }
+  ],
+  "invoiceCurrencyCode": "EUR",
+  "invoiceIssueDate": "2024-11-21T12:38:51.41+02:00",
+  "invoiceLines": [
+    {
+      "lineNumber": 1,
+      "invoicedQuantity": 1.0,
+      "lineVatInfo": {
+        "aadeVatData": {
+          "aadeVatExemptionCategory": null,
+          "aadeVatCategory": 1
+        },
+        "vatAmount": 19.35,
+        "vatCategoryCode": "S",
+        "vatRate": 24.0
+      },
+      "itemInfo": {
+        "itemInfoName": "ΒΑΡΕΛΙ 80 ΛΙΤΡΩΝ ΛΑΔΙΟΥ",
+        "itemInfoDescription": "ΒΑΡΕΛΙ 80 ΛΙΤΡΩΝ ΛΑΔΙΟΥ",
+        "sellerIdentifier": "97"
+      },
+      "netAmount": 80.65,
+      "priceDetails": {
+        "itemPriceBaseQuantity": 1,
+        "itemNetPrice": 80.65,
+        "itemPriceBaseQuantityUnitsCode": null,
+        "itemPriceDiscount": 0.0
+      },
+      "invoicedQuantityUnits": null,
+      "itemClassificationIdentifiers": null
+    }
+  ],
+  "invoiceTypeCode": "380",
+  "paymentMethods": [
+    {
+      "amount": 100.0,
+      "type": 5,
+      "signingAuthor": null,
+      "tipAmount": 0.0,
+      "paymentMethodInfo": null,
+      "signature": null,
+      "paymentMethodMark": null,
+      "transactionId": null,
+      "terminalId": null
+    }
+  ],
+  "seller": {
+    "branch": "0",
+    "sellerName": "DATA SOLUTION",
+    "sellerContact": {
+      "sellerContactEmail": "testb2g@ilyda.com"
+    },
+    "sellerPostalAddress": {
+      "sellerCountryCode": "GR",
+      "sellerCountrySubdivision": "ΝΕΑ ΙΩΝΙΑ",
+      "sellerAddressLine1": "ΣΙΝΩΠΗΣ 56",
+      "sellerAddressLine2": "56",
+      "sellerAddressLine3": "ΝΕΑ ΙΩΝΙΑ",
+      "sellerPostCode": "14233",
+      "sellerCity": "ΝΕΑ ΙΩΝΙΑ"
+    },
+    "sellerVatIdentifier": "EL177472438"
+  },
+  "serialNumber": "14",
+  "seriesNumber": "ΑΛΠΔΑ.Λ",
+  "docLevelAllowances": null,
+  "docLevelCharges": null,
+  "paymentDueDate": null,
+  "buyerReference": null,
+  "purchaseOrderReference": null,
+  "additionalSupportDocs": null,
+  "paymentTerms": "ΕΠΙ ΠΙΣΤΩΣΕΙ"
+}
